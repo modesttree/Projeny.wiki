@@ -1,5 +1,3 @@
-### <a id="introduction"></a>Introduction ###
-
 The purpose of Projeny is to allow your Unity3D project to easily scale in size without heavily impacting development time.
 
 Projeny allows you to:
